@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wwww西瓜网络_西瓜网络科技有限公司_西瓜网络品牌官网</title>
+<meta name="description" content="wwww西瓜网络是专注高速稳定的网络服务品牌，提供企业组网、云加速、跨境专线与安全防护方案，官网即享咨询与试用。">
+<meta name="keywords" content="wwww西瓜网络,西瓜网络,网络服务,企业组网,云加速,跨境专线">
+<link rel="canonical" href="https://www.wwwwxigua.net/">
+<meta property="og:title" content="wwww西瓜网络_西瓜网络科技有限公司_西瓜网络品牌官网">
+<meta property="og:description" content="wwww西瓜网络专注高速稳定的网络服务品牌，覆盖企业组网、云加速、跨境专线与安全防护。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f8a5a;
+  --brand-dark:#12633f;
+  --brand-light:#e6f6ee;
+  --accent:#ff6a3d;
+  --accent-soft:#fff1ea;
+  --ink:#12211a;
+  --ink-2:#3c5348;
+  --line:#dbe8e1;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,33,26,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.28rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#3fc37f);
+  display:grid;place-items:center;color:#fff;font-size:1rem;
+}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink-2);font-weight:600;font-size:.95rem;padding:.35rem 0;border-bottom:2px solid transparent}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.15rem;border-radius:999px;
+  font-weight:700;font-size:.92rem;border:none;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:0 8px 18px rgba(31,138,90,.28);text-decoration:none}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);margin:3px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(63,195,127,.22),transparent 65%),
+    radial-gradient(700px 360px at 4% 100%,rgba(255,106,61,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-light);
+  color:var(--brand-dark);font-weight:700;font-size:.85rem;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,2.85rem);letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,138,90,.3);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);text-decoration:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow)}
+.stat-float{
+  position:absolute;bottom:-18px;left:-14px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--brand-dark);
+}
+.stat-float small{display:block;font-weight:500;color:var(--ink-2)}
+
+/* metrics strip */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0 2.6rem}
+.metric{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;text-align:center;transition:.22s;
+}
+.metric:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--brand)}
+.metric b{display:block;font-size:1.5rem;color:var(--brand-dark);font-variant-numeric:tabular-nums}
+.metric span{font-size:.85rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+.sec-head p{font-size:1rem}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:1.15rem;font-weight:800;
+}
+.card h3{margin:.2rem 0 0}
+.card p{font-size:.94rem;margin:0}
+.card .meta{margin-top:auto;padding-top:.8rem;font-size:.84rem;color:var(--brand-dark);font-weight:700}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.case-card img{border-radius:12px;margin-bottom:.9rem}
+.hidden{display:none !important}
+.empty-tip{color:var(--ink-2);font-size:.95rem;padding:.6rem 0}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.65rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;
+  background:var(--brand-light);color:var(--brand-dark);border-radius:50%;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;
+}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.22s}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-body{padding:1.15rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-date{font-size:.8rem;color:var(--accent);font-weight:700}
+.news-body p{font-size:.92rem;margin:0}
+.news-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .78rem;font-size:.83rem;font-weight:700;
+  cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.is-liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.act.is-saved{background:var(--accent-soft);border-color:var(--accent);color:#b23a12}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .22s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),#1f8a5a 55%,#2fa76e);
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:rgba(255,255,255,.88);margin:0}
+.search-box{display:flex;gap:.5rem}
+.search-box input{
+  flex:1;min-width:0;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;
+}
+.search-box input::placeholder{color:rgba(255,255,255,.7)}
+.search-box input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.search-box button{background:#fff;color:var(--brand-dark);border:none;border-radius:999px;padding:.8rem 1.4rem;font-weight:800;cursor:pointer;white-space:nowrap;transition:.2s}
+.search-box button:hover{transform:translateY(-1px)}
+.search-result{grid-column:1/-1;font-size:.9rem;color:#fff;background:rgba(0,0,0,.14);border-radius:12px;padding:.7rem 1rem}
+
+/* footer */
+.site-footer{background:#0f231a;color:#c9dbd2;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c9dbd2;font-size:.92rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;
+}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,138,90,.32);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 2.2rem}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .cta-band{grid-template-columns:1fr;padding:2rem 1.4rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.open{max-height:420px}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.9rem 4vw}
+  .nav-cta{display:none}
+  .grid-3,.news-grid{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  section{padding:2.2rem 0}
+  .stat-float{left:0;bottom:-10px}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="wwww西瓜网络首页">
+      <span class="logo-mark" aria-hidden="true">西</span>wwww西瓜网络
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#service">核心服务</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#news">网络资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contact">获取方案</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">🌊 稳定网络 · 安心连接</span>
+        <h1>wwww西瓜网络，让每一次<em>连接</em>都清爽稳定</h1>
+        <p class="hero-lead">wwww西瓜网络是一家专注网络服务的品牌团队，面向企业与个人用户提供企业组网、云加速、跨境专线与安全防护一体化方案。从链路规划到 7×24 运维值守，西瓜网络以自研调度与多线路冗余，帮助客户在复杂网络环境中获得稳定、低时延的接入体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">免费获取方案</a>
+          <a class="btn btn-ghost" href="#solution">查看解决方案</a>
+        </div>
+        <ul class="check-list">
+          <li>全球多节点智能调度，自动绕开拥塞线路</li>
+          <li>专线、云加速与安全防护一站式交付</li>
+          <li>工程师 15 分钟响应，故障全程可视化追踪</li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/xigua-net-hero/880/620" alt="wwww西瓜网络机房中的多线路网络交换设备与运维人员" loading="eager" width="880" height="620">
+        <div class="stat-float">99.98%<small>近一年网络可用率</small></div>
+      </div>
+    </div>
+    <div class="wrap metrics" id="metrics">
+      <div class="metric"><b>1200+</b><span>服务企业客户</span></div>
+      <div class="metric"><b>58</b><span>覆盖城市节点</span></div>
+      <div class="metric"><b>15min</b><span>平均故障响应</span></div>
+      <div class="metric"><b>7×24</b><span>运维值守支持</span></div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Core Services</span>
+        <h2>西瓜网络的核心服务能力</h2>
+        <p>围绕“建得起、跑得稳、管得住”三个层次，wwww西瓜网络把网络能力拆解为可组合的服务模块，企业可以按业务规模逐步扩展，避免一次性投入过重。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">网</span>
+          <h3>企业组网与广域互联</h3>
+          <p>为多分支机构、门店与工厂提供 SD-WAN 组网方案，支持混合链路接入与策略路由，新旧线路平滑并行，业务迁移期间不中断。</p>
+          <span class="meta">适用：连锁零售 · 制造业 · 集团办公</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">速</span>
+          <h3>云加速与内容分发</h3>
+          <p>通过边缘节点缓存与协议优化，加速网站、应用与视频业务访问，兼顾首屏速度与带宽成本，动态请求同样可做链路优选。</p>
+          <span class="meta">适用：电商大促 · 在线教育 · 音视频</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">跨</span>
+          <h3>跨境专线与国际出口</h3>
+          <p>提供跨境 Office 组网与合规国际出口服务，配备多运营商冗余与质量探测，保障海外协作、数据同步与远程办公的稳定体验。</p>
+          <span class="meta">适用：外贸企业 · 跨境研发 · 海外仓</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">盾</span>
+          <h3>网络安全防护</h3>
+          <p>覆盖 DDoS 清洗、Web 应用防护与零信任接入，防护策略与流量分析联动，异常行为实时告警，减少安全事件造成的业务损失。</p>
+          <span class="meta">适用：官网门户 · 金融系统 · 政企平台</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">调</span>
+          <h3>智能链路调度平台</h3>
+          <p>自研可视化平台统一呈现线路质量、带宽占用与告警趋势，支持策略一键下发和历史回溯，让网络运维从经验判断转向数据驱动。</p>
+          <span class="meta">适用：IT 运维团队 · 多线路场景</span>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">守</span>
+          <h3>托管运维与技术保障</h3>
+          <p>由西瓜网络工程师承担日常巡检、变更协助与故障处置，重大活动前提供压力评估与保障预案，交付后持续跟进优化建议。</p>
+          <span class="meta">适用：中小团队 · 关键业务上线期</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Solutions</span>
+        <h2>按行业筛选：wwww西瓜网络的典型落地场景</h2>
+        <p>不同行业的网络诉求差异很大。点击下方标签，查看西瓜网络在对应场景中的方案要点与交付重点。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="行业方案筛选">
+        <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">全部场景</button>
+        <button class="chip" data-filter="retail" role="tab" aria-selected="false">连锁零售</button>
+        <button class="chip" data-filter="trade" role="tab" aria-selected="false">跨境电商</button>
+        <button class="chip" data-filter="edu" role="tab" aria-selected="false">在线教育</button>
+        <button class="chip" data-filter="mfg" role="tab" aria-selected="false">智能制造</button>
+      </div>
+      <div class="grid-3" id="caseGrid">
+        <article class="card case-card" data-cat="retail">
+          <img src="https://picsum.photos/seed/xigua-retail/640/400" alt="连锁门店收银终端通过西瓜网络专线稳定联网的场景" loading="lazy" width="640" height="400">
+          <h3>连锁零售门店统一组网</h3>
+          <p>为跨省门店部署轻量化接入设备，总部可统一下发策略，门店开业即插即用；高峰期收银与会员系统请求优先转发，减少排队积压。</p>
+        </article>
+        <article class="card case-card" data-cat="trade">
+          <img src="https://picsum.photos/seed/xigua-trade/640/400" alt="跨境电商团队使用西瓜网络跨境专线进行海外平台运营" loading="lazy" width="640" height="400">
+          <h3>跨境电商平台稳定访问</h3>
+          <p>通过国际出口与链路优选，降低海外店铺后台、广告平台与支付系统的访问波动，配合安全策略管控账号风险，团队协作更从容。</p>
+        </article>
+        <article class="card case-card" data-cat="edu">
+          <img src="https://picsum.photos/seed/xigua-edu/640/400" alt="在线课堂场景中西瓜网络云加速保障直播画面流畅" loading="lazy" width="640" height="400">
+          <h3>在线课堂低延时直播</h3>
+          <p>依托边缘节点与大文件分发能力，课程资料加载更快，直播链路抖动明显下降；课前自动压测，重要课程安排专人值守保障。</p>
+        </article>
+        <article class="card case-card" data-cat="mfg">
+          <img src="https://picsum.photos/seed/xigua-mfg/640/400" alt="工厂车间内设备通过西瓜网络广域互联完成数据回传" loading="lazy" width="640" height="400">
+          <h3>多厂区生产数据回传</h3>
+          <p>厂区之间以冗余链路互联，采集数据按优先级上云，断线期间本地缓存补传，避免生产看板因网络抖动出现数据缺口。</p>
+        </article>
+        <article class="card case-card" data-cat="retail">
+          <img src="https://picsum.photos/seed/xigua-store/640/400" alt="商场内多家门店共用西瓜网络接入服务的现场" loading="lazy" width="640" height="400">
+          <h3>商场多租户网络托管</h3>
+          <p>统一规划宽带接入与访客 WiFi 隔离，租户按需开通，运维排障定位到门店级别，减少重复布线与投诉处理成本。</p>
+        </article>
+        <article class="card case-card" data-cat="mfg">
+          <img src="https://picsum.photos/seed/xigua-device/640/400" alt="西瓜网络工程师在机房检查链路质量监测设备" loading="lazy" width="640" height="400">
+          <h3>设备远程运维与巡检</h3>
+          <p>通过加密通道远程管理前端设备，批量完成固件升级与配置校验，配合链路质量探测，把隐患处理放在业务受影响之前。</p>
+        </article>
+      </div>
+      <p class="empty-tip hidden" id="emptyTip">暂无匹配的场景，请切换其他行业标签。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap split">
+      <div>
+        <span class="sec-tag">About Us</span>
+        <h2>关于西瓜网络：把复杂的网络变简单</h2>
+        <p>wwww西瓜网络成立于 2014 年，团队核心成员来自电信运营商与云服务厂商，长期深耕企业网络接入与传输优化。品牌名“西瓜”取意清爽、解渴、开箱即食——我们希望网络服务也能像切开一颗好西瓜那样，直观、稳定、值得信赖。</p>
+        <p>目前西瓜网络已在 58 个城市部署节点，服务客户覆盖零售连锁、跨境电商、在线教育与智能制造等行业。我们坚持“方案讲清楚、过程可追踪、交付有复盘”的协作方式，让客户在网络项目上少走弯路。</p>
+        <ul class="check-list">
+          <li>2014 年起步，累计交付网络项目 3000 余个</li>
+          <li>自研调度平台，支持多线路自动切换与质量探测</li>
+          <li>专属客户成功团队，方案期内随时可约技术回访</li>
+          <li>支持试用验证，效果确认后再进入正式部署</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/xigua-team/760/620" alt="wwww西瓜网络技术团队在会议室讨论网络优化方案" loading="lazy" width="760" height="620">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Insights</span>
+        <h2>网络资讯与运维观察</h2>
+        <p>西瓜网络定期整理网络行业动态与实战经验，帮助客户在选型、部署与优化环节做出更稳妥的判断。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/xigua-news1/640/380" alt="数据中心内部多线路机柜与光纤接口的特写" loading="lazy" width="640" height="380">
+          <div class="news-body">
+            <span class="news-date">2026-12-18</span>
+            <h3>多线路冗余为什么仍是稳定性基石</h3>
+            <p>单条链路的理论带宽再高，也无法覆盖突发拥塞与割接风险。西瓜网络在多个项目中发现，异构链路叠加智能探测，往往比单纯升级带宽更能稳住体验。</p>
+            <div class="news-actions">
+              <button class="act js-like" data-count="128" aria-pressed="false">👍 <span class="n">128</span></button>
+              <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-share">分享</button>
+              <button class="act js-copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/xigua-news2/640/380" alt="运维人员在大屏前查看西瓜网络链路质量监控图表" loading="lazy" width="640" height="380">
+          <div class="news-body">
+            <span class="news-date">2026-12-09</span>
+            <h3>跨境办公组网的三项关键指标</h3>
+            <p>丢包率、时延抖动与稳定带宽是跨境协作体验的三大抓手。本文结合西瓜网络的实测数据，说明如何在预算与效果之间找到平衡点。</p>
+            <div class="news-actions">
+              <button class="act js-like" data-count="96" aria-pressed="false">👍 <span class="n">96</span></button>
+              <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-share">分享</button>
+              <button class="act js-copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://picsum.photos/seed/xigua-news3/640/380" alt="西瓜网络发布新版本智能调度平台的界面示意" loading="lazy" width="640" height="380">
+          <div class="news-body">
+            <span class="news-date">2026-11-27</span>
+            <h3>西瓜网络调度平台新增质量回溯功能</h3>
+            <p>新版本支持按时间轴回看线路质量变化，并自动标记告警区间，运维人员可以更快还原故障过程，为后续优化提供依据。</p>
+            <div class="news-actions">
+              <button class="act js-like" data-count="74" aria-pressed="false">👍 <span class="n">74</span></button>
+              <button class="act js-save" aria-pressed="false">☆ 收藏</button>
+              <button class="act js-share">分享</button>
+              <button class="act js-copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于 wwww西瓜网络，你可能想问</h2>
+        <p>点击问题展开查看解答。若仍存疑问，欢迎通过页面底部的联系入口与西瓜网络顾问沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">西瓜网络的组网方案需要更换现有设备吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。西瓜网络会先评估现有路由器与交换设备的能力，多数场景下可通过增加接入网关实现平滑升级，原有链路可继续并行使用，避免重复投入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">云加速服务是否适合中小网站？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>适合。wwww西瓜网络提供按量计费的入门方案，静态资源分发与基础防护同步开启，小体量网站也能以较低成本获得访问提速与基础安全保障。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">跨境专线的开通周期大概多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规城市通常可在 5 至 10 个工作日内完成交付，涉及特殊资源调度时会更长一些。西瓜网络会在签约前给出明确的排期与备选线路建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">故障时如何联系到西瓜网络工程师？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>客户可通过专属服务群、工单系统或 7×24 值班电话报障。西瓜网络承诺 15 分钟内响应，并在处置过程中同步进展，故障结束后提供复盘说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持先试用再决定？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。针对组网与云加速服务，西瓜网络可提供为期 7 天的验证期，客户在真实业务流量下观察效果，确认后再进入正式部署与计费。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>告诉我们你的网络需求</h2>
+          <p>留下关键词或场景描述，西瓜网络顾问会结合业务规模、覆盖城市与预算，给出可执行的建议。也可以输入“组网”“加速”“跨境”“安全”快速定位，或直接查看全部解决方案。</p>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <label for="siteSearch" class="hidden">站内关键词搜索</label>
+          <input id="siteSearch" type="search" placeholder="输入关键词，如：跨境 / 加速 / 安全 / 组网" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <p class="search-result hidden" id="searchResult" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>wwww西瓜网络</h3>
+        <p style="color:#a9c4b7;font-size:.92rem">专注企业组网、云加速、跨境专线与安全防护的一体化网络服务品牌，以稳定链路支撑业务持续在线。</p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#service">企业组网</a></li>
+          <li><a href="#service">云加速</a></li>
+          <li><a href="#service">跨境专线</a></li>
+          <li><a href="#service">网络安全</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#solution">行业方案</a></li>
+          <li><a href="#news">网络资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>服务热线：400-800-6612</li>
+          <li>邮箱：service@wwwwxigua.net</li>
+          <li>值守时间：7×24 小时</li>
+          <li><a href="#contact">在线咨询入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 wwww西瓜网络 版权所有</span>
+      <span>西瓜网络 · 稳定连接 · 清爽体验</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cases = document.querySelectorAll('.case-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cases.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.classList.toggle('hidden', !match);
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('hidden', shown > 0);
+    });
+  });
+
+  /* 点赞、收藏、分享、复制 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.js-like');
+    if(like){
+      var n = like.querySelector('.n');
+      var base = parseInt(like.getAttribute('data-count'), 10);
+      var liked = like.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('is-liked');
+        n.textContent = base;
+      }else{
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('is-liked');
+        n.textContent = base + 1;
+        showToast('已点赞，感谢阅读西瓜网络资讯');
+      }
+      return;
+    }
+    var save = e.target.closest('.js-save');
+    if(save){
+      var isSaved = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', isSaved ? 'false' : 'true');
+      save.classList.toggle('is-saved', !isSaved);
+      save.textContent = isSaved ? '☆ 收藏' : '★ 已收藏';
+      showToast(isSaved ? '已取消收藏' : '已加入收藏，稍后可在浏览器书签查看');
+      return;
+    }
+    var share = e.target.closest('.js-share');
+    if(share){
+      showToast('分享提示：复制页面链接即可分享给同事');
+      return;
+    }
+    var copy = e.target.closest('.js-copy');
+    if(copy){
+      var url = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      item.classList.toggle('open', !open);
+    });
+  });
+
+  /* 搜索过滤 */
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('siteSearch');
+  var result = document.getElementById('searchResult');
+  var map = {
+    '组网':'企业组网与广域互联：支持多分支 SD-WAN、混合链路与策略路由。',
+    '加速':'云加速与内容分发：边缘缓存、协议优化，提升网站与音视频访问速度。',
+    '跨境':'跨境专线与国际出口：多运营商冗余，保障海外协作与远程办公稳定。',
+    '安全':'网络安全防护：DDoS 清洗、Web 防护与零信任接入一体化部署。',
+    '专线':'跨境与行业专线：按需选择带宽，交付周期与排期提前确认。',
+    '运维':'托管运维服务：7×24 值守、巡检与故障复盘，响应时间 15 分钟起。',
+    '试用':'支持 7 天效果验证，真实业务流量下确认后再正式部署。'
+  };
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = input.value.trim();
+    result.classList.remove('hidden');
+    if(!kw){
+      result.textContent = '请输入关键词，例如：组网、加速、跨境、安全。';
+      return;
+    }
+    var hit = '';
+    Object.keys(map).forEach(function(k){
+      if(kw.indexOf(k) > -1 || k.indexOf(kw) > -1){ hit = map[k]; }
+    });
+    result.textContent = hit
+      ? '为你找到相关内容：' + hit
+      : '暂未找到与“' + kw + '”直接对应的条目，可尝试：组网、加速、跨境、安全、专线、运维、试用。';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"wwww西瓜网络",
+  "alternateName":"西瓜网络",
+  "url":"https://www.wwwwxigua.net/",
+  "description":"wwww西瓜网络是专注企业组网、云加速、跨境专线与网络安全防护的网络服务品牌。",
+  "foundingDate":"2014",
+  "areaServed":"中国",
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "telephone":"400-800-6612",
+    "email":"service@wwwwxigua.net",
+    "availableLanguage":["zh-CN"]
+  },
+  "hasOfferCatalog":{
+    "@type":"OfferCatalog",
+    "name":"西瓜网络服务目录",
+    "itemListElement":[
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"企业组网与广域互联"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"云加速与内容分发"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"跨境专线与国际出口"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"网络安全防护"}}
+    ]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"wwww西瓜网络",
+  "url":"https://www.wwwwxigua.net/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wwwwxigua.net/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
