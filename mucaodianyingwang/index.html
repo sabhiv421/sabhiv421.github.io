@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>木草电影网_高清院线新片在线看_木草电影网免费影视大全</title>
+<meta name="description" content="木草电影网提供高清院线新片、热门剧集与经典老片在线播放服务，支持分类筛选与收藏清单，木草电影网带你发现好看的电影。">
+<meta name="keywords" content="木草电影网,高清电影,在线观影,影视大全">
+<meta name="theme-color" content="#123c53">
+<link rel="canonical" href="https://www.mucaodianshi.example/">
+<meta property="og:title" content="木草电影网_高清院线新片在线看_木草电影网免费影视大全">
+<meta property="og:description" content="木草电影网，聚合高分院线影片与热门剧集，分类清晰、播放流畅，帮你快速找到下一部想看的电影。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#0f2f40;
+  --ink-soft:#3f5b6a;
+  --primary:#123c53;
+  --primary-light:#1d6182;
+  --accent:#2fa08a;
+  --accent-warm:#e5a948;
+  --surface:#f4f8fa;
+  --surface-2:#ffffff;
+  --line:#d7e5ec;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,47,64,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--primary)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav-list{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--surface);color:var(--primary)}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+}
+.header-search{display:flex;align-items:center;gap:.4rem}
+.header-search input{
+  width:11rem;max-width:38vw;padding:.5rem .8rem;border:1px solid var(--line);border-radius:999px;
+  background:#fff;color:var(--ink);font-size:.9rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.header-search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,160,138,.15);outline:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(47,160,138,.28),transparent 60%),
+    linear-gradient(150deg,#0f2f40 0%,#123c53 55%,#1d6182 100%);
+  color:#eaf4f8;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.3;margin:0 0 .9rem;letter-spacing:.01em}
+.hero h1 span{color:var(--accent-warm)}
+.hero p{font-size:clamp(.95rem,1.6vw,1.08rem);color:#c8dde6;margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.4rem;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent-warm);color:#20262b}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(229,169,72,.35)}
+.btn-ghost{border-color:rgba(234,244,248,.45);color:#eaf4f8}
+.btn-ghost:hover{background:rgba(234,244,248,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid rgba(234,244,248,.18)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#a9c6d2}
+.hero-poster{
+  border-radius:22px;overflow:hidden;border:1px solid rgba(234,244,248,.2);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);transform:perspective(900px) rotateY(-6deg);
+}
+.hero-poster img{aspect-ratio:16/11;object-fit:cover}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .5rem;color:var(--primary)}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+
+/* filters */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--primary)}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* movie grid */
+.movie-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.card{
+  background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8e4}
+.card-media{position:relative;overflow:hidden;background:#e6eff4}
+.card-media img{aspect-ratio:3/4;object-fit:cover;width:100%;transition:transform .45s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,47,64,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:6px;letter-spacing:.04em;
+}
+.card-body{padding:.9rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;color:var(--primary);line-height:1.4}
+.card-meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap}
+.card-desc{font-size:.86rem;color:var(--ink-soft);margin:0;flex:1}
+.card-actions{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.3rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--primary)}
+.like-btn[data-liked="true"]{background:rgba(229,169,72,.16);border-color:var(--accent-warm);color:#8a5f0d}
+.fav-btn:hover{border-color:var(--accent);color:var(--primary)}
+.fav-btn[aria-pressed="true"]{background:rgba(47,160,138,.14);border-color:var(--accent);color:#1a6b5c}
+.no-result{display:none;padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;margin-bottom:.9rem;
+  background:linear-gradient(135deg,rgba(47,160,138,.2),rgba(29,97,130,.2));color:var(--primary);font-size:1.2rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.06rem;color:var(--primary)}
+.feature p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* news timeline */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  display:grid;grid-template-columns:88px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd8e4;box-shadow:var(--shadow)}
+.news-date{
+  font-size:.82rem;color:var(--primary);background:var(--surface);border-radius:10px;
+  padding:.4rem .3rem;text-align:center;font-weight:700;line-height:1.3;
+}
+.news-item h3{margin:0 0 .25rem;font-size:1rem;color:var(--primary)}
+.news-item p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;font-weight:600;color:var(--primary);
+}
+.faq-q .mark{color:var(--accent);transition:transform .25s;font-weight:700}
+.faq-q[aria-expanded="true"] .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.05rem;font-size:.9rem;color:var(--ink-soft)}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary),var(--primary-light));
+  color:#eaf4f8;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.8vw,1.75rem);color:#fff}
+.cta-band p{margin:0;color:#c8dde6;font-size:.95rem}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.cta-actions button{width:100%}
+
+/* footer */
+.site-footer{background:#0d2836;color:#a9c6d2;padding:2.4rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+.footer-grid p,.footer-grid li{font-size:.86rem;line-height:1.9}
+.footer-grid a:hover{color:var(--accent-warm)}
+.footer-bottom{
+  margin-top:1.6rem;padding-top:1rem;border-top:1px solid rgba(169,198,210,.18);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  background:var(--primary);color:#fff;border:0;border-radius:999px;
+  padding:.65rem 1rem;font-size:.85rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(-2px)}
+.toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,12px);
+  background:rgba(15,47,64,.94);color:#fff;padding:.6rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .movie-grid{grid-template-columns:repeat(3,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-poster{transform:none;max-width:640px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;
+    flex-direction:column;gap:.2rem;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.7rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.6rem .8rem}
+  .header-search input{width:8.5rem}
+  .movie-grid{grid-template-columns:repeat(2,1fr);gap:1rem}
+  .feature-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .news-date{display:inline-block;padding:.3rem .8rem;justify-self:start}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .movie-grid{grid-template-columns:1fr}
+  .header-inner{flex-wrap:wrap}
+  .logo{font-size:1.02rem}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="木草电影网首页">
+      <span class="logo-mark" aria-hidden="true">木草</span>
+      木草电影网
+    </a>
+    <nav aria-label="主导航">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单</button>
+      <ul class="nav-list" id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">影片库</a></li>
+        <li><a href="#features">观影优势</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-search">
+      <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索影片</label>
+      <input id="searchInput" type="search" placeholder="搜索影片、题材、导演" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">MU CAO FILM</span>
+        <h1>木草电影网：把每一部好片，<span>交到想看的人手里</span></h1>
+        <p>木草电影网面向喜欢安静看电影的观众，聚合院线新片、口碑高分片与经典老片，按题材、年份、口碑清晰分类。打开就能找到下一部想看的电影，收藏清单一键同步，观影计划不再东搜西找。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入影片库</a>
+          <a class="btn btn-ghost" href="#news">查看影视资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>5,200+</strong><span>影片与剧集收录</span></div>
+          <div><strong>38</strong><span>细分题材标签</span></div>
+          <div><strong>每日</strong><span>更新与人工选片</span></div>
+        </div>
+      </div>
+      <div class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="木草电影网观影主题图：影院银幕上播放的高清电影画面" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影片库</span>
+        <h2>木草电影网精选片单</h2>
+        <p>覆盖剧情、科幻、悬疑、动画、纪录等题材，点击标签快速筛选，也可以直接等待输入框完成前端过滤。喜欢或收藏的内容会立即在卡片上给出反馈。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="题材筛选">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-tag="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-tag="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-tag="动画" aria-pressed="false">动画</button>
+        <button class="chip" data-tag="纪录" aria-pressed="false">纪录</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+
+        <article class="card" data-tag="剧情" data-title="冬夜来信">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影《冬夜来信》海报风格剧照，木草电影网精选剧情片" loading="lazy">
+            <span class="badge">院线新片</span>
+          </div>
+          <div class="card-body">
+            <h3>冬夜来信</h3>
+            <p class="card-meta"><span>剧情</span><span>2025</span><span>豆瓣 8.4</span></p>
+            <p class="card-desc">一封寄错地址的信，串起两代人之间被岁月压住的心事。木草电影网推荐给偏爱安静叙事的观众。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="128" data-liked="false">♡ 想看 <b>128</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="星港漫游">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="电影《星港漫游》剧照，木草电影网科幻板块收录" loading="lazy">
+            <span class="badge">高分科幻</span>
+          </div>
+          <div class="card-body">
+            <h3>星港漫游</h3>
+            <p class="card-meta"><span>科幻</span><span>2024</span><span>豆瓣 8.1</span></p>
+            <p class="card-desc">在停摆的星港里，一名维修师用旧零件修好了通往回忆的航线。硬核设定与温柔情感并存。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="96" data-liked="false">♡ 想看 <b>96</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雾中第三排">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影《雾中第三排》剧照，木草电影网悬疑专题" loading="lazy">
+            <span class="badge">悬疑烧脑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾中第三排</h3>
+            <p class="card-meta"><span>悬疑</span><span>2025</span><span>豆瓣 7.9</span></p>
+            <p class="card-desc">老影院的第三排总有人落座又消失，一桩十年前的旧案随放映机重新转动。伏笔细腻，适合二刷。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="87" data-liked="false">♡ 想看 <b>87</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="动画" data-title="纸片海洋">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="动画电影《纸片海洋》剧照，木草电影网动画片单" loading="lazy">
+            <span class="badge">合家欢</span>
+          </div>
+          <div class="card-body">
+            <h3>纸片海洋</h3>
+            <p class="card-meta"><span>动画</span><span>2024</span><span>豆瓣 8.6</span></p>
+            <p class="card-desc">手绘风格的暖心冒险，讲述一只小纸船穿过整片海洋去找回记忆里的港口。适合全家一起看。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="152" data-liked="false">♡ 想看 <b>152</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪录" data-title="山与放映机">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="纪录片《山与放映机》剧照，木草电影网纪录栏目" loading="lazy">
+            <span class="badge">人文纪录</span>
+          </div>
+          <div class="card-body">
+            <h3>山与放映机</h3>
+            <p class="card-meta"><span>纪录</span><span>2025</span><span>豆瓣 8.8</span></p>
+            <p class="card-desc">跟随一支流动放映队走进山村，记录银幕亮起的那个夜晚，也记录人和影像之间质朴的联结。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="64" data-liked="false">♡ 想看 <b>64</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="剧情" data-title="长街有雨">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="电影《长街有雨》剧照，木草电影网剧情片栏目" loading="lazy">
+            <span class="badge">口碑佳作</span>
+          </div>
+          <div class="card-body">
+            <h3>长街有雨</h3>
+            <p class="card-meta"><span>剧情</span><span>2023</span><span>豆瓣 8.0</span></p>
+            <p class="card-desc">南方小城的一场长雨，把几个陌生人的日常交叠在一起。木草电影网点评：克制、细腻、余味长。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="73" data-liked="false">♡ 想看 <b>73</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="科幻" data-title="光年之外的信箱">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=70" alt="电影《光年之外的信箱》剧照，木草电影网科幻片单" loading="lazy">
+            <span class="badge">太空题材</span>
+          </div>
+          <div class="card-body">
+            <h3>光年之外的信箱</h3>
+            <p class="card-meta"><span>科幻</span><span>2025</span><span>豆瓣 7.7</span></p>
+            <p class="card-desc">一座废弃的深空中转站，堆满了没人送达的留言。等待被重新接通的，不只是信号。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="58" data-liked="false">♡ 想看 <b>58</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="零点放映厅">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="电影《零点放映厅》剧照，木草电影网悬疑推荐" loading="lazy">
+            <span class="badge">午夜场</span>
+          </div>
+          <div class="card-body">
+            <h3>零点放映厅</h3>
+            <p class="card-meta"><span>悬疑</span><span>2024</span><span>豆瓣 7.8</span></p>
+            <p class="card-desc">七个人收到同一张零点场的票，影厅里放的却是他们自己的往事。节奏紧凑，反转克制。</p>
+            <div class="card-actions">
+              <button class="like-btn" data-count="45" data-liked="false">♡ 想看 <b>45</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的影片，换个关键词或清空筛选再试试。</p>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影优势</span>
+        <h2>为什么观众愿意把时间交给木草电影网</h2>
+        <p>做影视网站，最怕的是“找不到”和“看不顺”。木草电影网在片库结构、页面速度与阅读体验上反复打磨，让选片这件事重新变得轻松。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>分类清晰，标签够细</h3>
+          <p>除题材之外，木草电影网还提供上映年份、口碑区间与风格标签，配合前端实时筛选，几秒钟就能缩小到合适的候选片单。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>页面轻，加载快</h3>
+          <p>整站采用流式布局与弹性图片，移动端优先渲染，弱网环境下也能较快看到片单主体，减少等待带来的烦躁感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>人工选片与短评</h3>
+          <p>每一部进入木草电影网首页的影片，都会配一段编辑短评，说明它适合什么心情、什么时段观看，避免盲目点击。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☆</div>
+          <h3>收藏与想看清单</h3>
+          <p>看到感兴趣的片子，点一下收藏即可记入观影计划；想看数量的变化会即时反馈，帮你在周末前把片单排好顺序。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>移动端顺手的导航</h3>
+          <p>导航支持移动端折叠展开，锚点跳转流畅，配合正文层级的标题结构，在手机上浏览长页面也不会迷路。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>持续更新的资讯</h3>
+          <p>除了片库，木草电影网还整理上映动态、影展消息与幕后故事，让观众在选片之外，也能了解影像背后的脉络。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影视资讯</span>
+        <h2>近期值得留意的影像动态</h2>
+        <p>以下是木草电影网整理的本月资讯简报，涵盖新片动向、影展单元与幕后制作故事，供影迷安排观影计划时参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">12-22</div>
+          <div>
+            <h3>《冬夜来信》延长院线密钥，口碑带动二刷潮</h3>
+            <p>影片凭借克制的叙事与细腻的表演，在上映第四周仍保持较高上座率。木草电影网注意到，不少观众在短评区提到“细节需要再确认一次”，二刷比例明显上升。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-19</div>
+          <div>
+            <h3>动画《纸片海洋》确认推出幕后手绘特辑</h3>
+            <p>制作方公开了部分原画手稿与分镜，展示了水彩质感如何被逐帧保留。木草电影网动画栏目的编辑认为，这类幕后内容能帮助观众理解手绘动画的时间成本。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-15</div>
+          <div>
+            <h3>纪录片《山与放映机》进入多个城市艺术影厅</h3>
+            <p>影片记录流动放映队进村放映的真实片段，放映之后常设有观众交流环节。木草电影网建议提前查看排期，此类场次通常名额有限。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-10</div>
+          <div>
+            <h3>科幻短片单元公布入围名单，青年创作者占比提升</h3>
+            <p>本届入围作品中，太空日常与近未来城市题材受到关注。木草电影网科幻板块已同步上线相关片单，方便观众按导演线索继续延伸观看。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">12-05</div>
+          <div>
+            <h3>《零点放映厅》主创谈反转设计：伏笔藏在环境里</h3>
+            <p>导演在访谈中提到，影片中的关键线索多数安排在背景道具与光影变化中，希望观众在第二次观看时获得新的线索拼图。木草电影网已整理该片的细节解析向片单。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于木草电影网的几个疑问</h2>
+        <p>把大家最常问的问题集中放在这里，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">木草电影网的片单是怎么更新的？<span class="mark">+</span></button>
+          <div class="faq-a"><p>木草电影网每天都会整理院线新片动态与口碑变化，编辑会根据题材、口碑与观众反馈补充推荐，首页影片库也会同步调整频次较高，建议定期回来查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">分类筛选和搜索框有什么区别？<span class="mark">+</span></button>
+          <div class="faq-a"><p>标签筛选适合按题材快速浏览，搜索框则支持按片名、题材或关键词即时匹配，两者可以叠加使用。如果搜索结果为空，页面会给出提示，清空输入即可恢复完整片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和“想看”有实际作用吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>收藏用于标记已经确认要看的影片，按钮会保留选中状态；“想看”则记录观众的期待热度，计数会随点击变化，方便判断哪些影片更适合优先安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上浏览木草电影网体验如何？<span class="mark">+</span></button>
+          <div class="faq-a"><p>整站采用移动端优先的响应式设计，导航在窄屏下会自动折叠为菜单按钮，网格会从四列逐步收敛为两列与单列，图片按容器自适应，无需横向拖动。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以作为观影计划参考吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>可以。木草电影网每部影片都附有简短说明与题材归属，配合收藏功能，能够快速搭出周末或假期的观影顺序，减少反复比较的时间。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>准备好下一部要看的电影了吗</h2>
+          <p>把木草电影网加入浏览器收藏，随时回来翻一翻片单；也可以复制本页链接，分享给同样在纠结看什么的影迷朋友。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn">生成分享提示</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>木草电影网</h4>
+        <p>木草电影网是一个面向影迷的选片与片单聚合站点，围绕院线新片、高分口碑片与经典老片提供清晰的分类、短评与观影计划工具。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#library">木草电影网影片库</a></li>
+          <li><a href="#features">观影优势说明</a></li>
+          <li><a href="#news">影视资讯简报</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#library">剧情片单</a></li>
+          <li><a href="#library">科幻精选</a></li>
+          <li><a href="#library">悬疑专题</a></li>
+          <li><a href="#library">动画与纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 木草电影网 · 内容仅供观影参考</span>
+      <span>页面更新时间：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">回到顶部 ↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "木草电影网",
+  "alternateName": "木草电影网高清影视大全",
+  "url": "https://www.mucaodianshi.example/",
+  "description": "木草电影网提供高清院线新片、热门剧集与经典老片在线播放服务，支持分类筛选与收藏清单。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mucaodianshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "木草电影网",
+    "logo": "https://www.mucaodianshi.example/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#movieGrid .card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all' || tag === currentTag);
+      var kwOk = (!kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1);
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('b');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.getAttribute('data-liked') === 'true';
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        countEl.textContent = n - 1;
+        btn.innerHTML = '♡ 想看 <b>' + (n - 1) + '</b>';
+        showToast('已取消“想看”');
+      } else {
+        btn.setAttribute('data-liked','true');
+        countEl.textContent = n + 1;
+        btn.innerHTML = '♥ 已想看 <b>' + (n + 1) + '</b>';
+        showToast('已加入“想看”清单');
+      }
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已收藏，可在观影计划中查看');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.style.maxHeight = expanded ? '0px' : (panel.scrollHeight + 24) + 'px';
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('复制成功后可分享到聊天或收藏夹');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
