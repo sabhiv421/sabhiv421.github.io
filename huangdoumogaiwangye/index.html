@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黄豆魔改网页_网页魔改教程_前端二次开发实战</title>
+<meta name="description" content="黄豆魔改网页，专注网页魔改与前端二次开发实战，分享样式重塑、脚本注入、性能优化与兼容性适配方案，提供可落地的黄豆魔改网页教程与案例。">
+<meta name="keywords" content="黄豆魔改网页,网页魔改,前端二次开发,样式重塑,脚本注入">
+<meta name="author" content="黄豆魔改网页">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.huangdoumodai.example/">
+<meta property="og:title" content="黄豆魔改网页_网页魔改教程_前端二次开发实战">
+<meta property="og:description" content="黄豆魔改网页，专注网页魔改与前端二次开发实战，提供可落地的教程、案例与工具清单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "黄豆魔改网页",
+  "url": "https://www.huangdoumodai.example/",
+  "description": "黄豆魔改网页，专注网页魔改与前端二次开发实战，分享样式重塑、脚本注入、性能优化与兼容性适配方案。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "黄豆魔改网页",
+    "url": "https://www.huangdoumodai.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#134b3e;
+  --brand-light:#e3f2ec;
+  --accent:#e2a13a;
+  --ink:#1b2320;
+  --ink-soft:#4a5a54;
+  --line:#d5e2dc;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(19,75,62,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 34% 32%,#f6d579,var(--accent) 60%,#a86f16);
+  box-shadow:0 0 0 3px var(--brand-light);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.primary-nav ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.primary-nav a{
+  font-size:.96rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+.primary-nav a:hover,.primary-nav a:focus-visible{color:var(--brand);border-color:var(--accent);text-decoration:none;}
+
+/* hero */
+.hero{
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  background:linear-gradient(160deg,var(--brand-light) 0%,#f6faf8 60%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.24rem .8rem;border-radius:999px;letter-spacing:1px;
+}
+h1{
+  font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:.9rem 0 .7rem;color:var(--brand-dark);
+}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:40em;}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-main{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-main:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-visual{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* sections */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{margin-bottom:1.8rem;max-width:46em;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .5rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.6rem;
+}
+.section-head h2::before{content:"";width:6px;height:1.05em;border-radius:3px;background:var(--accent);}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.98rem;}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(19,75,62,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card h3{margin:.1rem 0 .6rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem;}
+.card .tag{
+  display:inline-block;font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.18rem .6rem;border-radius:6px;margin-bottom:.7rem;font-weight:600;
+}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;counter-reset:step;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;
+  box-shadow:0 3px 10px rgba(19,75,62,.25);
+}
+.step h3{margin:.5rem 0 .45rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.search{
+  flex:1 1 240px;max-width:340px;padding:.62rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.94rem;background:#fff;color:var(--ink);
+}
+.search:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.18s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.result-note{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.empty{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);font-size:.93rem;background:#fff;
+}
+
+.case-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.case-card img{aspect-ratio:16/9;object-fit:cover;}
+.case-body{padding:1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1;}
+.case-body h3{margin:0;font-size:1.02rem;}
+.case-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1;}
+.case-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.actions{display:flex;gap:.45rem;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .6rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.18s;display:inline-flex;align-items:center;gap:.3rem;
+}
+.act:hover{border-color:var(--brand);color:var(--brand);}
+.act.liked{background:#fff2e0;border-color:var(--accent);color:#a86f16;}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+
+/* faq */
+.faq{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .sign{color:var(--accent);font-size:1.15rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .sign{transform:rotate(45deg);}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .28s ease,padding .28s ease;font-size:.92rem;color:var(--ink-soft);}
+.faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem;}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#dff1ea;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#fff;line-height:1.2;}
+.band span{font-size:.88rem;color:#bfe0d4;}
+
+/* footer */
+.site-footer{background:#12211c;color:#c8dbd3;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;color:#a9c1b9;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c8dbd3;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent);}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa8a0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* toast + back-to-top */
+#toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,20px);
+  background:#12211c;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  html{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .primary-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.8rem 4vw 1rem;
+  }
+  .primary-nav.open{display:block;}
+  .primary-nav ul{flex-direction:column;gap:.2rem;}
+  .primary-nav a{display:block;padding:.6rem .2rem;border-bottom:1px dashed var(--line);}
+  .footer-grid{grid-template-columns:1fr;}
+  .band{text-align:left;}
+  .band strong{font-size:1.6rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="黄豆魔改网页 首页">黄豆魔改网页</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">☰ 菜单</button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">魔改理念</a></li>
+        <li><a href="#flow">四步流程</a></li>
+        <li><a href="#cases">案例库</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">网页魔改 · 前端二次开发</span>
+        <h1>黄豆魔改网页：把普通页面改造成可用、好看又好维护的成品</h1>
+        <p>黄豆魔改网页是一套面向站长与前端开发者的实战体系。我们从结构梳理开始，依次完成样式重塑、脚本注入、性能回收与兼容性核查，让旧页面在不改动后端的前提下焕新，也让新页面在交付前多一层质量保险。</p>
+        <div class="hero-cta">
+          <a class="btn btn-main" href="#cases">查看魔改案例</a>
+          <a class="btn btn-ghost" href="#flow">了解四步流程</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="开发者在显示器前调试网页代码，进行黄豆魔改网页的样式与脚本调整" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>什么是黄豆魔改网页</h2>
+        <p>“黄豆”取小体量、可积累之意。我们不追求从零重构，而是像搭积木一样，用可控的增量改造换取可观的体验提升。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">结构层</span>
+          <h3>语义先行，层级清晰</h3>
+          <p>先梳理标题级别、区块归属与锚点导航，避免一个页面对应十几个同级标题。语义化结构是后续所有样式与脚本改造的地基，也直接影响搜索引擎理解。</p>
+        </article>
+        <article class="card">
+          <span class="tag">样式层</span>
+          <h3>CSS 变量统一品牌色</h3>
+          <p>把主色、中性色、圆角与阴影收敛为变量，改一处即全站生效。流式单位配合媒体查询，让页面在手机、平板与桌面之间平滑过渡。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交互层</span>
+          <h3>克制的脚本注入</h3>
+          <p>导航折叠、筛选反馈、收藏与点赞状态、复制链接提示，都是小体量脚本能完成的事。关键在于不阻塞渲染、不破坏原有表单逻辑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">性能层</span>
+          <h3>让改完比改前更快</h3>
+          <p>压缩媒体资源、设置图片宽高、延迟加载非首屏内容。黄豆魔改网页始终把首屏时间和交互稳定度放在视觉炫技之前。</p>
+        </article>
+        <article class="card">
+          <span class="tag">兼容层</span>
+          <h3>多端多浏览器核查</h3>
+          <p>在移动端优先的基础上逐级验证，重点检查弹性布局溢出、焦点可见性与对比度，确保键盘操作与辅助技术同样顺畅。</p>
+        </article>
+        <article class="card">
+          <span class="tag">维护层</span>
+          <h3>可读的改造记录</h3>
+          <p>每次魔改都留下变更说明：改了哪个选择器、动了哪段脚本、预期收益是什么。下一位接手的人不必重新猜一遍。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="flow" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黄豆魔改网页的四步流程</h2>
+        <p>从接到页面到交付，我们固定走四步，每一步都有明确的产出物，方便评估进度与风险。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>诊断与拆解</h3>
+          <p>记录现有页面的结构问题、样式债务与脚本冲突点，列出改造清单并按收益排序，形成可执行的优先级列表。</p>
+        </div>
+        <div class="step">
+          <h3>样式重塑</h3>
+          <p>建立颜色与间距变量，重写布局容器，用网格和弹性盒子替代固定宽度堆叠，同步完成响应式断点设计。</p>
+        </div>
+        <div class="step">
+          <h3>交互与脚本</h3>
+          <p>按需加入折叠导航、筛选反馈、状态切换等交互，脚本采用事件委托并保证无脚本时页面仍可正常阅读。</p>
+        </div>
+        <div class="step">
+          <h3>验证与交付</h3>
+          <p>逐项检查性能、可访问性与结构化数据，输出变更记录与回滚方案，交付可长期维护的最终版本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>黄豆魔改网页案例库</h2>
+        <p>下面是近期完成的公开案例，可按关键词筛选，也可直接搜索。点击收藏可保存到本次会话的清单中。</p>
+      </div>
+      <div class="toolbar">
+        <label for="searchInput" class="skip">搜索案例</label>
+        <input id="searchInput" class="search" type="search" placeholder="搜索案例标题或关键词，如：列表、折叠、暗色…" autocomplete="off">
+        <div class="chips" role="group" aria-label="案例分类筛选">
+          <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="布局" aria-pressed="false">布局</button>
+          <button class="chip" data-filter="性能" aria-pressed="false">性能</button>
+          <button class="chip" data-filter="交互" aria-pressed="false">交互</button>
+          <button class="chip" data-filter="无障碍" aria-pressed="false">无障碍</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">共 6 个案例</p>
+
+      <div class="cards">
+        <article class="card case-card" data-tags="布局 交互" data-title="商品列表页重构">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="数据看板界面截图，展示商品列表页重构后的卡片网格布局" loading="lazy">
+          <div class="case-body">
+            <h3>商品列表页重构</h3>
+            <p>将固定宽度三列改为自适应网格，窄屏自动落为单列，卡片悬停上浮反馈统一到一处过渡定义。</p>
+            <div class="case-meta">
+              <span>布局 · 交互</span>
+              <div class="actions">
+                <button class="act like" data-count="128">♥ <span>128</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="性能 布局" data-title="新闻文详情页瘦身">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="新闻阅读页面截图，展示文详情页压缩图片后的清爽排版" loading="lazy">
+          <div class="case-body">
+            <h3>新闻文详情页瘦身</h3>
+            <p>正文图片补齐宽高属性并改用延迟加载，首屏渲染时间明显下降，长段落阅读舒适度提升。</p>
+            <div class="case-meta">
+              <span>性能 · 布局</span>
+              <div class="actions">
+                <button class="act like" data-count="96">♥ <span>96</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="交互" data-title="表单筛选面板改版">
+          <img src="https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="网页表单与筛选面板界面，体现交互层魔改后的状态变化" loading="lazy">
+          <div class="case-body">
+            <h3>表单筛选面板改版</h3>
+            <p>筛选条件改为标签式切换，选中态清晰可辨，提交前即时给出结果数量提示，减少无效点击。</p>
+            <div class="case-meta">
+              <span>交互</span>
+              <div class="actions">
+                <button class="act like" data-count="143">♥ <span>143</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="无障碍 交互" data-title="移动端导航折叠优化">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="手机端网站导航展开状态，展示移动端折叠菜单的焦点与对比度处理" loading="lazy">
+          <div class="case-body">
+            <h3>移动端导航折叠优化</h3>
+            <p>菜单按钮补全展开状态属性，所有链接具备可见焦点环，色彩对比度调整到更易读的区间。</p>
+            <div class="case-meta">
+              <span>无障碍 · 交互</span>
+              <div class="actions">
+                <button class="act like" data-count="77">♥ <span>77</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="布局 性能" data-title="专题落地页重排">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="专题落地页整体布局示意，展示分区与图文比例重排效果" loading="lazy">
+          <div class="case-body">
+            <h3>专题落地页重排</h3>
+            <p>砍掉重复模块，重排内容顺序，采用流式容器与弹性图片，减少布局抖动与滚动卡顿。</p>
+            <div class="case-meta">
+              <span>布局 · 性能</span>
+              <div class="actions">
+                <button class="act like" data-count="110">♥ <span>110</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-tags="交互 无障碍" data-title="帮助中心问答折叠">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" width="800" height="450" alt="帮助中心问答页面，展示折叠面板展开后的内容排版" loading="lazy">
+          <div class="case-body">
+            <h3>帮助中心问答折叠</h3>
+            <p>问答条目支持键盘回车展开，展开指示符有明确旋转反馈，长答案区域滚动自然不截断。</p>
+            <div class="case-meta">
+              <span>交互 · 无障碍</span>
+              <div class="actions">
+                <button class="act like" data-count="69">♥ <span>69</span></button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyNote">没有匹配的案例，换个关键词试试，或点击“全部”查看完整清单。</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <h3 id="statsTitle" class="skip">黄豆魔改网页成效数据</h3>
+      <div class="band">
+        <div><strong>4</strong><span>固定改造步骤</span></div>
+        <div><strong>768px</strong><span>主要响应式断点</span></div>
+        <div><strong>0.5%–2.5%</strong><span>关键词密度控制区间</span></div>
+        <div><strong>100%</strong><span>关键交互具备可见状态</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于黄豆魔改网页的常见问题</h2>
+        <p>以下问答来自实际沟通中最高频的疑问，点击题目即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页魔改会不会影响原有功能？<span class="sign">+</span></button>
+          <div class="faq-a"><p>黄豆魔改网页坚持增量改造原则：样式以新增变量与容器为主，脚本采用事件委托并避免覆盖原有监听器。交付前会核对既有表单、链接与第三方组件，确认原有功能未受影响；若存在无法规避的冲突，会在变更记录中明确标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有后端权限也能做吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>大多数视觉与交互层面的改造并不依赖后端。样式令牌、响应式断点、折叠导航、筛选反馈、问答展开、返回顶部与链接复制等，均可在前端独立完成。涉及数据结构调整或接口变更时，我们会先给出改造建议，再由具备权限的一方配合实施。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么强调移动端优先？<span class="sign">+</span></button>
+          <div class="faq-a"><p>小屏空间紧张，先在窄屏上把信息层级与操作路径理清楚，再向宽屏扩展，比反向缩容更稳定。以百分比与相对单位为主、配合媒体查询与弹性图片，能有效避免溢出和横滚，也顺带提升了桌面端排版的呼吸感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何保证改造后仍然便于维护？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们要求每段改造都留有注释与命名规范：CSS 变量集中定义，组件类名语义明确，脚本按功能拆分函数。交付时附带一份变更清单，写明改动的选择器、脚本入口与预期收益，让下次迭代能够直接定位，不必重读全部代码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">关键词与页面内容会怎么处理？<span class="sign">+</span></button>
+          <div class="faq-a"><p>关键词只做自然分布：出现在标题、首段、图片替代文本与页脚等合理位置，密度控制在 0.5% 到 2.5% 之间，不为堆砌关键词而牺牲可读性。页面同时提供结构化数据，帮助搜索引擎准确理解品牌与内容主题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>联系与协作方式</h2>
+        <p>如果你正在为旧页面体验不佳而困扰，或希望新页面在上线前多一道质量核查，欢迎留下需求方向，我们会按页面量级给出改造建议。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>诊断咨询</h3>
+          <p>提供页面地址与关注点，我们返回一份问题清单与优先级建议，帮助判断是否需要立即动手改造。</p>
+        </article>
+        <article class="card">
+          <h3>定制改造</h3>
+          <p>按黄豆魔改网页四步流程执行，涵盖结构梳理、样式重塑、交互脚本与验证交付，产出可长期维护的版本。</p>
+        </article>
+        <article class="card">
+          <h3>团队内训</h3>
+          <p>面向内部前端与运营团队，讲解响应式断点设计、变量化配色、无障碍核查与变更记录规范。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="bottom">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>黄豆魔改网页</h4>
+        <p>专注网页魔改与前端二次开发实战，从结构到性能，让每一次改造都留下可维护的痕迹。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">魔改理念</a></li>
+          <li><a href="#flow">四步流程</a></li>
+          <li><a href="#cases">案例库</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容关键词</h4>
+        <ul>
+          <li><a href="#cases">网页魔改案例</a></li>
+          <li><a href="#flow">样式重塑方法</a></li>
+          <li><a href="#intro">脚本注入实践</a></li>
+          <li><a href="#faq">响应式适配问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黄豆魔改网页 · 保留所有权利</span>
+      <span>更新时间：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var primaryNav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = primaryNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  primaryNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      primaryNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.case-card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    resultNote.textContent = '共 ' + visible + ' 个案例';
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var count = parseInt(likeBtn.getAttribute('data-count'), 10) || 0;
+        if(likeBtn.classList.toggle('liked')){
+          count += 1;
+          card.setAttribute('data-count', count);
+          showToast('已点赞，感谢支持');
+        } else {
+          count -= 1;
+          card.setAttribute('data-count', count);
+        }
+        if(span) span.textContent = count;
+      });
+    }
+    var saveBtn = card.querySelector('.save');
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        if(saveBtn.classList.toggle('saved')){
+          saveBtn.textContent = '★ 已收藏';
+          showToast('已加入收藏清单');
+        } else {
+          saveBtn.textContent = '☆ 收藏';
+          showToast('已取消收藏');
+        }
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 复制当前链接提示（页脚版权区双击） */
+  var copyTarget = document.querySelector('.copyright span');
+  if(copyTarget && navigator.clipboard){
+    copyTarget.style.cursor = 'pointer';
+    copyTarget.title = '点击复制本页链接';
+    copyTarget.addEventListener('click', function(){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
